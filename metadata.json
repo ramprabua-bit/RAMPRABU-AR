@@ -1,0 +1,8 @@
+{
+  "name": "Sri Vel Enterprises AC Service Portal",
+  "description": "A comprehensive AC service management platform for Sri Vel Enterprises, featuring customer booking, real-time tracking, owner billing, and GST reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
